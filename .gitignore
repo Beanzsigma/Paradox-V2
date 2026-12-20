@@ -1,0 +1,10 @@
+# PROS build outputs
+bin/
+firmware/
+*.elf
+*.bin
+*.map
+
+# Editor and OS files
+.vscode/
+.DS_Store
