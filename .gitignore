@@ -1,10 +1,17 @@
-# PROS build outputs
-bin/
-firmware/
-*.elf
-*.bin
-*.map
+# Compiled Object files
+*.o
+*.obj
 
-# Editor and OS files
+# Executables
+*.bin
+*.elf
+
+# PROS
+bin/
 .vscode/
-.DS_Store
+.cache/
+compile_commands.json
+temp.log
+temp.errors
+*.ini
+.d/

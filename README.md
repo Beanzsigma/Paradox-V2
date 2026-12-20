@@ -12,7 +12,7 @@ Select the autonomous routine by setting `AUTON_SLOT` in `src/main.cpp` to `1` o
 
 ## Setup
 
-This is a starter scaffold. The PROS CLI and V5 kernel template are not present in this workspace yet, so it has not been compiled. Open the PROS integrated terminal, create/apply the V5 kernel template for this folder, and add LemLib 0.5.6 with:
+This project uses the PROS V5 kernel 4.2.3 with LemLib 0.5.6 applied. The PROS CLI is available from the PROS integrated terminal in VS Code. Hardware ports and drivetrain measurements are placeholders and need to be matched to the robot before use.
 
 ```sh
 pros c add-depot LemLib https://raw.githubusercontent.com/LemLib/LemLib/depot/stable.json
